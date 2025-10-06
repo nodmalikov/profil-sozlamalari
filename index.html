@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil sozlamalari</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center min-h-screen ml-2 mr-2" style="font-family: Rubik;">
+
+    <!-- Profil Card -->
+    <div
+        class="bg-white shadow-md rounded-2xl p-8 w-96 text-center transform transition duration-300 hover:scale-102 hover:shadow-2xl">
+        <img id="profileImg" src="https://cdn-icons-png.flaticon.com/512/4140/4140037.png" alt="avatar"
+            class="w-32 h-32 rounded-full mx-auto mb-4 object-cover border-4 border-gray-200">
+        <h2 id="profileName" class="text-2xl font-bold text-gray-800 mb-2">Nodirbek</h2>
+        <p class="text-gray-600"><strong>Yosh:</strong> <span id="profileAge">24</span></p>
+        <p class="text-gray-600"><strong>Email:</strong> <span id="profileEmail">example@gmail.com</span></p>
+        <p class="text-gray-600"><strong>Shahar:</strong> <span id="profileCity">Farg'ona</span></p>
+        <button id="openBtn"
+            class="mt-5 bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg text-base shadow-md transition">✏️
+            Edit</button>
+    </div>
+
+    <!-- Edit Modal -->
+    <div id="editModal" class="fixed inset-0 hidden bg-black bg-opacity-50 flex items-center justify-center">
+        <div class="bg-white rounded-lg shadow-lg w-96 p-6 mr-2 ml-2">
+            <h3 class="text-lg font-semibold mb-4">Profilni tahrirlash</h3>
+            <form id="editForm" class="space-y-3">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Ism</label>
+                    <input placeholder="Ismingizni kiriting" type="text" id="inputName" value="Nodirbek"
+                        class="w-full border rounded-lg px-3 py-2 mt-1">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Yosh</label>
+                    <input placeholder="Yoshingizni kiriting" type="number" id="inputAge" value="24"
+                        class="w-full border rounded-lg px-3 py-2 mt-1">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Email</label>
+                    <input placeholder="Emailingizni kiriting" type="email" id="inputEmail" value="example@gmail.com"
+                        class="w-full border rounded-lg px-3 py-2 mt-1">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Shahar</label>
+                    <input placeholder="Shaharingizni kiriting" type="text" id="inputCity" value="Farg'ona"
+                        class="w-full border rounded-lg px-3 py-2 mt-1">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700">Avatar (rasm yuklash)</label>
+                    <input placeholder="Rasmingizni tanlang" type="file" id="inputImg" accept="image/*"
+                        class="w-full border rounded-lg px-3 py-2 mt-1">
+                </div>
+                <div class="flex justify-end space-x-2 pt-4">
+                    <button id="closeBtn" type="button"
+                        class="px-4 py-2 bg-gray-300 rounded-lg hover:bg-gray-400 transition">Bekor
+                        qilish</button>
+                    <button type="submit"
+                        class="px-4 py-2 bg-green-600 text-white rounded-lg hover:bg-green-700 shadow-md transition">Saqlash</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- JS links -->
+    <script src="./app.js"></script>
+</body>
+
+</html>
